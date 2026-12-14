@@ -1,0 +1,8 @@
+EventID,Timestamp,Computer,Username,LogonType,SourceIP,Description
+4624,2026-12-14 09:15:22,WIN-PC01,pavan,2,192.168.1.10,Successful logon
+4625,2026-12-14 09:18:45,WIN-PC01,admin,3,192.168.1.55,Failed logon
+4625,2026-12-14 09:19:02,WIN-PC01,admin,3,192.168.1.55,Failed logon
+4625,2026-12-14 09:19:19,WIN-PC01,admin,3,192.168.1.55,Failed logon
+4624,2026-12-14 09:25:10,WIN-PC01,pavan,10,192.168.1.20,Successful logon
+4672,2026-12-14 09:30:00,WIN-PC01,administrator,2,192.168.1.10,Special privileges assigned
+4634,2026-12-14 09:35:00,WIN-PC01,pavan,2,192.168.1.10,Logoff
