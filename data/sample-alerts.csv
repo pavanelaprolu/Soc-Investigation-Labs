@@ -1,0 +1,7 @@
+Alert_ID,Timestamp,Username,Source_IP,Destination_IP,Hostname,Event_Type,Failed_Attempts,Severity,Status
+SOC-001,2026-12-15 09:10:00,john,192.168.1.15,192.168.1.100,WORKSTATION-01,Failed Login,8,High,Under Investigation
+SOC-002,2026-12-15 09:15:00,admin,185.220.101.10,192.168.1.100,SERVER-01,Multiple Failed Logins,15,Critical,Under Investigation
+SOC-003,2026-12-15 09:20:00,mary,192.168.1.25,192.168.1.110,WORKSTATION-02,Successful Login,0,Low,Normal
+SOC-004,2026-12-15 09:25:00,service_account,192.168.1.30,192.168.1.120,SERVER-02,Failed Login,5,Medium,Under Investigation
+SOC-005,2026-12-15 09:30:00,admin,185.220.101.10,192.168.1.100,SERVER-01,Successful Login,0,Critical,Under Investigation
+SOC-006,2026-12-15 09:35:00,alex,192.168.1.40,192.168.1.130,WORKSTATION-03,Successful Login,0,Low,Normal
