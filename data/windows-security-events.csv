@@ -1,0 +1,14 @@
+
+Timestamp,Event_ID,Computer,Username,Source_IP,Logon_Type,Description
+2026-12-16 08:10:00,4624,WIN-PC-01,john,192.168.1.10,2,Successful Logon
+2026-12-16 08:15:00,4625,WIN-PC-01,admin,203.0.113.50,3,Failed Logon
+2026-12-16 08:16:00,4625,WIN-PC-01,admin,203.0.113.50,3,Failed Logon
+2026-12-16 08:17:00,4625,WIN-PC-01,admin,203.0.113.50,3,Failed Logon
+2026-12-16 08:18:00,4625,WIN-PC-01,admin,203.0.113.50,3,Failed Logon
+2026-12-16 08:20:00,4624,WIN-PC-01,admin,203.0.113.50,10,Successful Logon
+2026-12-16 08:25:00,4672,WIN-PC-01,admin,203.0.113.50,10,Special Privileges Assigned
+2026-12-16 08:30:00,4624,WIN-PC-02,mary,192.168.1.20,2,Successful Logon
+2026-12-16 08:35:00,4625,WIN-PC-02,peter,198.51.100.25,3,Failed Logon
+2026-12-16 08:40:00,4634,WIN-PC-01,john,192.168.1.10,2,Account Logoff
+2026-12-16 08:45:00,4688,WIN-PC-01,admin,203.0.113.50,10,New Process Created
+2026-12-16 08:50:00,4720,WIN-PC-02,admin,192.168.1.20,2,User Account Created
