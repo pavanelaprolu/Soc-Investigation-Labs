@@ -1,0 +1,31 @@
+LINUX AUTHENTICATION LOG ANALYSIS
+=============================================
+
+1. FAILED LOGIN ATTEMPTS
+203.0.113.50: 5 failed attempts
+198.51.100.25: 1 failed attempts
+
+2. SUCCESSFUL LOGINS
+192.168.1.10: 1 successful logins
+203.0.113.50: 1 successful logins
+192.168.1.20: 1 successful logins
+
+3. INVALID USER ACTIVITY
+198.51.100.25: 1 invalid user events
+
+4. SUSPICIOUS IP ADDRESSES
+ALERT: 203.0.113.50 generated 5 failed logins
+
+5. FAILED AND SUCCESSFUL LOGIN CORRELATION
+REVIEW REQUIRED: 203.0.113.50 had failed and successful logins
+
+6. SUDO ACTIVITY
+Dec 18 09:10:00 linux-server sudo: john : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+Dec 18 09:30:00 linux-server sudo: admin : TTY=pts/1 ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+
+7. INVESTIGATION SUMMARY
+Unique failed-login IPs: 2
+Unique successful-login IPs: 3
+IPs with repeated failures: 1
+IPs with both failed and successful logins: 1
+Sudo events: 2

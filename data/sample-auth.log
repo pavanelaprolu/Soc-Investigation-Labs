@@ -1,0 +1,13 @@
+
+Dec 18 09:00:01 linux-server sshd[1001]: Accepted password for john from 192.168.1.10 port 51234 ssh2
+Dec 18 09:05:12 linux-server sshd[1002]: Failed password for invalid user admin from 203.0.113.50 port 42001 ssh2
+Dec 18 09:05:18 linux-server sshd[1003]: Failed password for invalid user admin from 203.0.113.50 port 42002 ssh2
+Dec 18 09:05:24 linux-server sshd[1004]: Failed password for invalid user admin from 203.0.113.50 port 42003 ssh2
+Dec 18 09:05:30 linux-server sshd[1005]: Failed password for root from 203.0.113.50 port 42004 ssh2
+Dec 18 09:06:10 linux-server sshd[1006]: Accepted password for admin from 203.0.113.50 port 42005 ssh2
+Dec 18 09:10:00 linux-server sudo: john : TTY=pts/0 ; USER=root ; COMMAND=/usr/bin/systemctl status ssh
+Dec 18 09:15:00 linux-server sshd[1007]: Failed password for peter from 198.51.100.25 port 43001 ssh2
+Dec 18 09:20:00 linux-server sshd[1008]: Accepted publickey for mary from 192.168.1.20 port 44001 ssh2
+Dec 18 09:25:00 linux-server sshd[1009]: Invalid user test from 198.51.100.25 port 45001
+Dec 18 09:30:00 linux-server sudo: admin : TTY=pts/1 ; USER=root ; COMMAND=/usr/bin/cat /etc/shadow
+Dec 18 09:35:00 linux-server sshd[1010]: Failed password for root from 203.0.113.50 port 46001 ssh2
