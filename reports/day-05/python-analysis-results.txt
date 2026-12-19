@@ -1,0 +1,26 @@
+PYTHON SECURITY LOG ANALYSIS
+=======================================================
+
+Total events analyzed: 12
+Failed login events: 5
+Successful login events: 4
+Privilege escalation events: 1
+Invalid user events: 1
+Process execution events: 1
+
+FAILED LOGINS BY SOURCE IP
+198.51.100.40: 1
+203.0.113.25: 4
+
+DETECTION FINDINGS
+1. HIGH: 203.0.113.25 generated 4 failed login attempts.
+2. CRITICAL: 203.0.113.25 had repeated failed logins followed by successful authentication. Validate account activity.
+3. CRITICAL: Privilege escalation event detected. User=admin, IP=203.0.113.25, Host=LINUX-SERVER-01.
+4. MEDIUM: Invalid user attempt. User=test, IP=198.51.100.30.
+5. REVIEW: Process execution event. User=admin, IP=203.0.113.25, Host=LINUX-SERVER-01.
+
+INVESTIGATION SUMMARY
+Unique source IPs: 5
+Total detection findings: 5
+
+Note: Automated findings require analyst validation.
