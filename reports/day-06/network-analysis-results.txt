@@ -1,0 +1,27 @@
+NETWORK TRAFFIC ANALYSIS REPORT
+==================================================
+
+Total network events: 12
+Allowed connections: 5
+Blocked connections: 7
+
+BLOCKED CONNECTIONS BY SOURCE IP
+198.51.100.45: 2
+203.0.113.60: 5
+
+SENSITIVE PORT ACTIVITY
+Total sensitive port events: 7
+
+DETECTION FINDINGS
+1. HIGH: 203.0.113.60 generated 5 blocked connections.
+2. REVIEW: Connection to sensitive port 22 from 203.0.113.60 to 192.168.1.100 - BLOCKED.
+3. REVIEW: Connection to sensitive port 22 from 203.0.113.60 to 192.168.1.100 - BLOCKED.
+4. REVIEW: Connection to sensitive port 22 from 203.0.113.60 to 192.168.1.100 - BLOCKED.
+5. REVIEW: Connection to sensitive port 3389 from 203.0.113.60 to 192.168.1.100 - BLOCKED.
+6. REVIEW: Connection to sensitive port 445 from 198.51.100.45 to 192.168.1.100 - BLOCKED.
+7. REVIEW: Connection to sensitive port 445 from 203.0.113.60 to 192.168.1.100 - BLOCKED.
+8. REVIEW: Connection to sensitive port 3389 from 198.51.100.45 to 192.168.1.100 - BLOCKED.
+
+INVESTIGATION SUMMARY
+Total findings: 8
+Analyst validation is required before incident confirmation.
