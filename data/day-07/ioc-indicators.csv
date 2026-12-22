@@ -1,0 +1,5 @@
+ioc_type,ioc_value,source,observation,severity,status
+IP,198.51.100.23,Authentication Logs,Multiple failed login attempts,High,Suspicious
+IP,203.0.113.45,Network Logs,Unusual connection attempt,Medium,Under Investigation
+Domain,suspicious-login.example,DNS Logs,Simulated suspicious domain lookup,High,Suspicious
+Hash,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,Sample Dataset,Simulated file hash,Medium,Unverified
