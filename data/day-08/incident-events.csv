@@ -1,0 +1,7 @@
+Timestamp,Event_ID,Username,Source_IP,Event_Type,Status,Description
+2026-12-24 09:00:00,4625,employee01,198.51.100.23,Login,Failed,Invalid password
+2026-12-24 09:01:00,4625,employee01,198.51.100.23,Login,Failed,Invalid password
+2026-12-24 09:02:00,4625,employee01,198.51.100.23,Login,Failed,Invalid password
+2026-12-24 09:03:00,4625,employee01,198.51.100.23,Login,Failed,Invalid password
+2026-12-24 09:05:00,4624,employee01,198.51.100.23,Login,Success,Successful authentication
+2026-12-24 09:10:00,4634,employee01,198.51.100.23,Logout,Success,Session ended
