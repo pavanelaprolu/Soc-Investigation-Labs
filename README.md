@@ -2,62 +2,128 @@
 
 ## About This Project
 
-SOC Investigation Labs is a hands-on cybersecurity project focused on Security Operations Center (SOC) investigations, security log analysis, threat detection, and incident response.
+SOC Investigation Labs is a hands-on cybersecurity
+project focused on Security Operations Center
+investigations, security log analysis, threat detection,
+IOC investigation and incident response.
 
-This repository documents practical investigation scenarios using Python, simulated security logs, and SOC analysis methodologies.
+This project demonstrates simulated SOC Analyst L1
+investigation workflows using Python, security datasets
+and structured investigation documentation.
 
 ## Project Objectives
 
-- Analyze authentication and security logs.
+- Analyze authentication logs.
 - Identify suspicious login activities.
-- Investigate repeated failed login attempts.
-- Detect potential brute-force attacks.
-- Analyze suspicious IP addresses.
-- Understand SIEM investigation workflows.
-- Map security findings to MITRE ATT&CK.
-- Prepare structured incident investigation reports.
+- Detect repeated failed login attempts.
+- Investigate network traffic.
+- Analyze Indicators of Compromise.
+- Map activities to MITRE ATT&CK.
+- Prepare incident investigation reports.
+- Maintain evidence documentation.
+- Generate SHA-256 evidence hashes.
 
-## Technologies & Tools
+## Technologies Used
 
 - Python
 - Linux Fundamentals
+- Windows Security Events
+- CSV
 - SIEM Concepts
 - Wazuh
 - IBM QRadar
 - Microsoft Sentinel
 - MITRE ATT&CK
-- Git & GitHub
+- SHA-256
+- Git and GitHub
 
 ## Project Modules
 
-1. Authentication Log Analysis
-2. Failed Login Investigation
-3. Suspicious IP Analysis
-4. Brute-Force Detection
-5. Python-Based Log Analysis
-6. SIEM Investigation Workflow
-7. MITRE ATT&CK Mapping
-8. Incident Response Documentation
+| Day | Module |
+|---|---|
+| 01 | Project Setup |
+| 02 | Linux Authentication Investigation |
+| 03 | Security Investigation Fundamentals |
+| 04 | Python Authentication Log Analysis |
+| 05 | Security Event Analysis |
+| 06 | Network Traffic Analysis |
+| 07 | IOC Investigation |
+| 08 | Incident Investigation |
+| 09 | Evidence Handling |
+| 10 | Evidence Integrity Verification |
 
 ## Repository Structure
 
-The repository will contain datasets, Python scripts, investigation reports, screenshots, and technical documentation.
+```text
+SOC-Investigation-Labs/
+|
+|-- data/
+|   |-- day-07/
+|   |-- day-08/
+|   |-- day-09/
+|   |-- raw/
+|
+|-- docs/
+|   |-- day-07/
+|   |-- day-08/
+|   |-- day-09/
+|   |-- day-10/
+|
+|-- reports/
+|   |-- day-04/
+|   |-- day-05/
+|   |-- day-06/
+|   |-- day-07/
+|   |-- day-08/
+|   |-- day-09/
+|   |-- day-10/
+|
+|-- scripts/
+|   |-- analyze_auth_logs.py
+|   |-- analyze_security_logs.py
+|   |-- analyze_network_traffic.py
+|   |-- evidence_integrity.py
+|
+|-- README.md
+|-- requirements.txt
 
-## Learning Outcomes
+Key Investigation
+Incident ID: SOC-2026-008
 
-- Practical SOC investigation experience.
+Incident: Suspicious Authentication Activity
+
+Findings:
+- Four failed login attempts.
+- One successful authentication.
+- One logout event.
+- Further investigation required.
+
+Evidence Integrity
+
+Implemented SHA-256 hashing to generate
+integrity baselines for registered evidence files.
+
+Learning Outcomes
+
+- SOC investigation workflows.
 - Security event analysis.
-- Threat detection fundamentals.
-- Incident documentation.
-- Hands-on cybersecurity skills.
+- Python-based log analysis.
+- Network traffic investigation.
+- IOC identification.
+- MITRE ATT&CK mapping.
+- Incident response documentation.
+- Evidence handling and integrity.
 
-## Project Status
+Project Status
+COMPLETED - 10 Days of SOC Investigation Labs
+Disclaimer
 
-🚧 In Progress
+This project uses simulated security logs
+and controlled scenarios for educational purposes.
 
-*Note: This project uses simulated security logs and controlled lab scenarios for educational purposes. No unauthorized systems are targeted.*
+No unauthorized systems are targeted.
 
----
+Author
+Pavan Elaprolu
 
-**Author:** Pavan Elaprolu  
-**Domain:** Cybersecurity | Security Operations Center (SOC)
+Cybersecurity | SOC Analyst L1 Portfolio
